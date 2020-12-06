@@ -1,9 +1,9 @@
 **Date/Location:** 27-Nov-2020, Google Meet <br/><br/>
 **Attendees:** <br/>
 **Md. Sifaat (MS)**<br/> 
-**Tanjiba Nowrin (TN)** <br/> 
-**Md. Imran Hasan (IH)** <br/> 
-**Sabbir Hossain Talukder (ST)** <br/><br/>
+**Tanjiba Nowrin (NT)** <br/> 
+**Md. Imran Hasan (IO)** <br/> 
+**Sabbir Hossain Talukder (SH)** <br/><br/>
 **Start Time:** 10.00pm<br/>
 **End Time:** 11.00pm<br/>
 
@@ -18,5 +18,5 @@
 
 |           Action          |     Allocated team member(s)    |  deadline  |
 |:-------------------------:|:-------------------------------:|:----------:|
-| Research Coding Standards | IH, ST                          | 07/12/2020 |
-| Documentation Tool        | MS, TN                           | 07/12/2020 |
+| Research Coding Standards | IO, SH                          | 07/12/2020 |
+| Documentation Tool        | MS, NT                           | 07/12/2020 |
