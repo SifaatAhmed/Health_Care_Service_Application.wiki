@@ -20,7 +20,7 @@
 |1.0 |15.11.2020   |Md. Sifaat   |   |
 |2.0 |16.11.2020   |Tanjiba Nowrin  |   |
 |3.0 |18.11.2020   |Md. Imran Hasan  |   |
-|4.0 |22.11.2020   |Sabbir Hossain Talukder  |   |
+|4.0 |19.11.2020   |Sabbir Hossain Talukder  |   |
 
 # Chapter 1
 ## Introduction
