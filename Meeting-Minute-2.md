@@ -1,9 +1,11 @@
-
-Date/Location: 13-Aug-2020, Discord
-Attendees: Abrar Sultan Hud (AS), Kazi Anik Islam (A), Md.Shafayet                     
-           Alam (MS), Md. Al – Amin (MA)
-Start Time: 8.00pm
-End Time: 8.45pm
+Date/Location: 15-Dec-2020, Google Meet:
+**Attendees:** <br/>
+**Md. Sifaat (MS)**<br/> 
+**Tanjiba Nowrin (NT)** <br/> 
+**Md. Imran Hasan (IO)** <br/> 
+**Sabbir Hossain Talukder (SH)** <br/><br/>
+**Start Time:** 10.00pm<br/>
+**End Time:** 11.00pm<br/>
 
 Decisions
 =========
