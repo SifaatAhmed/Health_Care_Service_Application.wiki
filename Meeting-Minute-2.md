@@ -25,7 +25,7 @@ Actions
   ------------------------------------------------------------------------ -------------------------- -----------------
                               Use case diagram                                       |  SH, IO |           20/12/2020
                               Use case details                                       |  MS, NT |           20/12/2020
-|Create a Draft UI Design for "Appointment with doctor’s" Use Case                   |    NT   |           20/12/2020
+|Create a Draft UI Design for "appointment with doctor’s" Use Case                   |    NT   |           20/12/2020
 
 |Create a Draft UI Design for " COVID-19 test & Treatment" Use Case                  |    NT   |           20/12/2020   
 
