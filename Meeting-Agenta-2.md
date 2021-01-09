@@ -1,5 +1,5 @@
 # Meeting Agenda
-#### Date/Location: 15-December-2020, Discord 
+#### Date/Location: 15-December-2020, Google Meet
 
  Information Updates/Reminders 
 ============================= 
