@@ -18,13 +18,13 @@ Actions
 
 |           Action          |     Allocated team member(s)    |  deadline  |
 |:-------------------------:|:-------------------------------:|:----------:|
-| Use case diagram  | SH, I0                        | 16/08/2020 |
-| Use case details        | MS, NT                           | 16/08/2020 |
-| Create a Draft UI Design for "appointment with doctor’s" Use Case | NT                        | 16/08/2020 |
-| Create a Draft UI Design for " COVID-19 test & Treatment" Use Case     | NT                           | 16/08/2020 |
-| Create a Draft UI Design for "Search Similar Medicine" Use Case| SH                          | 16/08/2020 |
-| Create a Draft UI Design for " Reserve ward or Cabin online" Use Case       | SH                          | 16/08/2020 |
-| Create a Draft UI Design for "Emergency Blood Donation" Use Case | MS                          | 16/08/2020 |
-| Create a Draft UI Design for "Emergency Services" Use Case      | MS                           | 16/08/2020 |
-| Create a Draft UI Design for "Consultant with Doctor as form" Use Case        | IO                           | 16/08/2020 |
-| Create a Draft UI Design for "Special care for heart patient & diabetes." Use Case | IO                          | 16/08/2020 |
+| Use case diagram  | SH, I0                        | 20/12/2020 |
+| Use case details        | MS, NT                           | 20/12/2020 |
+| Create a Draft UI Design for "appointment with doctor’s" Use Case | NT                        | 20/12/2020 |
+| Create a Draft UI Design for " COVID-19 test & Treatment" Use Case     | NT                           | 20/12/2020 |
+| Create a Draft UI Design for "Search Similar Medicine" Use Case| SH                          | 20/12/2020 |
+| Create a Draft UI Design for " Reserve ward or Cabin online" Use Case       | SH                          | 20/12/2020 |
+| Create a Draft UI Design for "Emergency Blood Donation" Use Case | MS                          | 20/12/2020 |
+| Create a Draft UI Design for "Emergency Services" Use Case      | MS                           | 20/12/2020 |
+| Create a Draft UI Design for "Consultant with Doctor as form" Use Case        | IO                           | 20/12/2020 |
+| Create a Draft UI Design for "Special care for heart patient & diabetes." Use Case | IO                          | 20/12/2020 |
