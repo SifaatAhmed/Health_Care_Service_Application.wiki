@@ -20,11 +20,11 @@ Actions
 |:-------------------------:|:-------------------------------:|:----------:|
 | Use case diagram  | AS, A                          | 16/08/2020 |
 | Use case details        | MS, MA                           | 16/08/2020 |
-| Create a Draft UI Design for  "Search Similar Medicine" Use Case | MS                         | 16/08/2020 |
-| Create a Draft UI Design for  "Check Covid-19 Symptoms Online" Use Case     | MS                           | 16/08/2020 |
-| Create a Draft UI Design for  "Plasma Service" Use Case | AS                          | 16/08/2020 |
-| Create a Draft UI Design for  "Get Emergency Services" Use Case       | AS                          | 16/08/2020 |
-| Create a Draft UI Design for  "Reserve Hospital Facilities" Use Case | A                          | 16/08/2020 |
-| Create a Draft UI Design for  "Order Covid-19 Test in Home" Use Case        | A                           | 16/08/2020 |
-| Create a Draft UI Design for "Blog" Use Case | MA                          | 16/08/2020 |
-| Create a Draft UI Design for  "Consult Doctor" Use Case       | MA                           | 16/08/2020 |ssss
+| Create a Draft UI Design for "appointment with doctor’s" Use Case | MS                         | 16/08/2020 |
+| Create a Draft UI Design for " COVID-19 test & Treatment" Use Case     | MS                           | 16/08/2020 |
+| Create a Draft UI Design for "Search Similar Medicine" Use Case| AS                          | 16/08/2020 |
+| Create a Draft UI Design for " Reserve ward or Cabin online" Use Case       | AS                          | 16/08/2020 |
+| Create a Draft UI Design for "Emergency Blood Donation" Use Case | A                          | 16/08/2020 |
+| Create a Draft UI Design for "Emergency Services" Use Case      | MA                           | 16/08/2020 |
+| Create a Draft UI Design for "Consultant with Doctor as form" Use Case        | A                           | 16/08/2020 |
+| Create a Draft UI Design for "Special care for heart patient & diabetes." Use Case | MA                          | 16/08/2020 |
