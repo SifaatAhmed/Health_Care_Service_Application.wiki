@@ -20,10 +20,10 @@ The best ways to write unit tests for your code is to first start with a smalles
 
 Python's unit testing framework was inspired by java's JUnit and has similar features as major unit testing frameworks in other languages. Python's unit testing framework offers various features like (Source: TutorialsPoint)
 
-Test automation
-Sharing of setup and shutdown code for tests
-Aggregating tests into collections
-Independence of the tests from the reporting framework
+1.Test automation
+2.Sharing of setup and shutdown code for tests
+3.Aggregating tests into collections
+4.Independence of the tests from the reporting framework
 
 [Python Unit Test Module](https://docs.python.org/3/library/unittest.html)
 
