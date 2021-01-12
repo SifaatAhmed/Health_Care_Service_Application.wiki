@@ -1,6 +1,6 @@
 # Use Case details
 
-### Title: Doctor appointment  
+### Title: Doctor Appointment  
 **Actor:** User <br/>
 **Scenario:** 
        1. User will see the doctors information .
@@ -26,14 +26,14 @@
  1. Unsuccessful: User can’t get an appointment  and showing error message and ask for try again.
 1. Exception : Stay in the same page if possible.
 
-### Title: Covid-19 test .
+### Title: Covid-19 Test .
 **Actor:** User <br/>
 **Scenario:** 
 1. User has to put patient`s name, age, NID number/birth certificate, email id and house address.
 1. User have to select date & time to fix an appointment.
 1. User will get the test result as  mobile message.
 1. If the test result is positive , management  will suggest the user to contact with doctor immediately and  make conversation with doctor.
- 1. User can get emergency plasma request or donation service.
+1. User can get emergency plasma request or donation service.
 
 **Exception:**
 1. Too many server request is not controllable for the server.
@@ -53,7 +53,7 @@
 1. Exception : Stay in the same page if possible.
 
 
-### Title: Emergency medical services (EMS) .
+### Title: Emergency Medical Services (EMS) .
 **Actor:** User <br/>
 **Scenario:**
 1. User has put his/her name, age, blood group, NID number/Passport number/Birth Certificate number, contact number and house address to request emergency medical services (EMS).
@@ -82,7 +82,7 @@
 1. Unsuccessful: Due to server problem user can’t request services. User can see an error message and system are asking for try again.
 1. Exception : Stay in the same page if possible.
 
-### Title: blood donate .
+### Title: Blood Donate .
 **Actor:** User <br/>
 **Scenario:**
 1. User has to choose between donate or request option.
@@ -110,7 +110,7 @@
 1. Unsuccessful: Due to server problem user can’t request or donate blood. User can see an error message and system are asking for try again.
 1. Exception : Stay in the same page if possible.
 
-### Title: diabetic status.
+### Title: Diabetic Status.
 **Actor:** User <br/>
 **Scenario:**
 1. User has to put his/her name, age.
@@ -134,7 +134,7 @@
 1. Unsuccessful: Due to server problem user can’t request for diabetic test. User can see an error message and system are asking for try again.
 1. Exception : Stay in the same page if possible.
 
-### Title:  Heart checkup.
+### Title:  Heart Checkup.
 **Actor:** User <br/>
 **Scenario:**
 1. User has to put his/her name, age, sex, marital status, address.
@@ -159,7 +159,7 @@
 1. Unsuccessful: Due to server problem user can’t request for heart checkup. User can see an error message and system are asking for try again.
 1. Exception : Stay in the same page if possible.
 
-### Title: Search similar medicine 
+### Title: Search Similar Medicine 
 **Actor:** User <br/>
 **Scenario:**
 1. User have to put the medicine generic name to search for similar medicine brands.
@@ -185,7 +185,7 @@
 1. Unsuccessful: Due to server problem and database error user can’t find the similar medicine. User can see an error message and system are asking for try again.
 1. Exception : Stay in the same page if possible.
 
-### Title: Reserve or book ward sit or cabin.
+### Title: Reserve or Book Ward Sit or Cabin.
 **Actor:** User <br/>
 
 **Scenario:**
