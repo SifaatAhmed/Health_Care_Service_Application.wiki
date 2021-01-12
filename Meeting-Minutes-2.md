@@ -20,8 +20,8 @@ Actions
 
 |           Action          |     Allocated team member(s)    |  deadline  |
 |:-------------------------:|:-------------------------------:|:----------:|
-| Use case diagram  | SH, I0                        | 20/12/2020 |
-| Use case details        | MS, NT                           | 20/12/2020 |
+| Use case diagram  | SH                        | 20/12/2020 |
+| Use case details        |  NT                           | 20/12/2020 |
 | Create a Draft UI Design for "appointment with doctor’s" Use Case | NT                        | 20/12/2020 |
 | Create a Draft UI Design for " COVID-19 test & Treatment" Use Case     | NT                           | 20/12/2020 |
 | Create a Draft UI Design for "Search Similar Medicine" Use Case| SH                          | 20/12/2020 |
