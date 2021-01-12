@@ -1,7 +1,7 @@
 
-Date/Location: 12-01-2021, Google Meet
-Start Time: 9.00 pm
-End Time: 10 pm
+Date/Location: 11-01-2021, Google Meet
+Start Time: 10.00 pm
+End Time: 11.00 pm
 
 Decisions
 
