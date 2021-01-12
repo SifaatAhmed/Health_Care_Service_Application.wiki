@@ -1,5 +1,5 @@
 
-Date/Location: 05-Sep-2020, Google Meet
+Date/Location: 12-01-2021, Google Meet
 Start Time: 9.00 pm
 End Time: 10 pm
 
