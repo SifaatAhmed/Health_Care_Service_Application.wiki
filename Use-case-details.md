@@ -10,12 +10,12 @@
        1. User has register on the system.
 
   
-**Exception: **
+**Exception:**
 1. Too many server request is not controllable for the server.
 1. Too much user at a same time can cause server traffic.
 1. User Input error.
 
-**Precondition: **
+**Precondition:**
 1. Users can read and write English.
 1. Users have devices that support internet service.
 1. Users have internet connection.
